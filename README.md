@@ -17,3 +17,11 @@ Segmen pelanggan apa saja yang ada dan mana penyumbang pendapatan terbesar?
 
 ## Testing
 pip install -r requirements.txt, lalu pytest dan ruff check .
+
+
+## Arsitektur dan Teknologi
+Lihat docs/architecture.md. Python, DuckDB, scikit-learn, Airflow, Docker, GitHub Actions.
+
+## Hasil
+1.003.213 baris valid, 64.158 dikarantina. Segmen pelanggan utama (1.191 orang)
+menyumbang 73,51% pendapatan pelanggan teridentifikasi.
