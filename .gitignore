@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/raw/
+data/bronze/
+data/silver/
+data/quarantine/
+data/state/
+data/warehouse/
+logs/
+.env
+*.tmp

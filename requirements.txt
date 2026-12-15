@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pyarrow
+duckdb
+scikit-learn
+matplotlib
+pytest
+ruff
